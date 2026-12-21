@@ -1,10 +1,10 @@
-from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     app_name: str = "Smart E-Commerce Agentic AI"
     app_version: str = "1.0.0"
-    debug: bool = True
+    debug: bool = False
 
     database_url: str
 
@@ -12,6 +12,5 @@ class Settings(BaseSettings):
         env_file=".env",
         extra="ignore"
     )
-
 
 settings = Settings()
