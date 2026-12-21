@@ -1,3 +1,11 @@
 beautifulsoup4
 requests
 pymongo
+fastapi
+uvicorn
+pydantic-settings
+httpx
+email-validator
+langchain-ollama
+langgraph
+python-dotenv
