@@ -27,7 +27,10 @@ app = FastAPI(
     version="1.0.0"
 )
 
-
+allow_origins=[
+    "http://localhost:5173",
+    "https://YOUR-FRONTEND-NAME.onrender.com",
+],
 # CORS Configuration
 app.add_middleware(
     CORSMiddleware,
