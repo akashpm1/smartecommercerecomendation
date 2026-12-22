@@ -37,9 +37,8 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+        "https://smart-ecommerce-frontend-c7ml.onrender.com",
         "https://smartecommercerecomendation.vercel.app",
-        "https://smartecommercerecomendation-xhuo-git-main-akashpms-projects.vercel.app",
-        "https://smartecommercerecomendation-xhuo-rbkst7402-akashpms-projects.vercel.app",
     ],
     allow_credentials=False,
     allow_methods=["*"],
