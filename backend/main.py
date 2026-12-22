@@ -35,6 +35,8 @@ app.add_middleware(
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "https://smartecommercerecomendation.vercel.app",
+        "https://smartecommercerecomendation-xhuo-git-main-akashpms-projects.vercel.app",
+        "https://smartecommercerecomendation-xhuo-rbkst7402-akashpms-projects.vercel.app",
     ],
     allow_credentials=False,
     allow_methods=["*"],
